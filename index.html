@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AeroSpace - Foguete de Pressão</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="header glass">
+    <div class="logo"> Projeto AeroSpace</div>
+    <nav>
+      <a href="#funciona">Funcionamento</a>
+      <a href="#fisica">Física</a>
+      <a href="#tutorial">Tutorial</a>
+      <a href="#materiais">Materiais</a>
+      <a href="#lancamento">Lançamento</a>
+      <a href="#galeria">Equipes</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="badge"> Projeto Escolar 2026</div>
+      <h1>Foguete de <span>Pressão</span></h1>
+      <p>Explorando a ciência aeroespacial com física e engenharia.</p>
+    </div>
+    <div class="rocket-wrapper">
+      <div class="rocket-glow"></div>
+      <img class="rocket" src="https://cdn-icons-png.flaticon.com/512/3212/3212608.png" alt="Foguete">
+    </div>
+  </section>
+
+  <!-- FUNCIONAMENTO -->
+  <section id="funciona" class="section">
+    <div class="section-title">
+      <span>Operação</span>
+      <h2>Como o foguete funciona?</h2>
+    </div>
+    <div class="cards-grid">
+      <div class="info-card reveal">
+        <i class="fa-solid fa-wind"></i>
+        <h3>Pressão do Ar</h3>
+        <p>O ar comprimido armazena energia dentro do foguete. Quanto maior a pressão, maior a força do lançamento.</p>
+      </div>
+      <div class="info-card reveal">
+        <i class="fa-solid fa-gauge-high"></i>
+        <h3>Bomba de Pressão</h3>
+        <p>A bomba injeta ar no foguete utilizando pressão controlada através de um medidor.</p>
+      </div>
+      <div class="info-card reveal">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Impulso</h3>
+        <p>Quando liberado, o ar comprimido sai rapidamente, empurrando o foguete para cima.</p>
+      </div>
+      <div class="info-card reveal">
+        <i class="fa-solid fa-rocket"></i>
+        <h3>Lançamento</h3>
+        <p>O foguete utiliza ação e reação para subir em alta velocidade.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="fisica" class="section">
+    <div class="section-title">
+      <span>Ciência Aplicada</span>
+      <h2>A física por trás do projeto</h2>
+    </div>
+    <div class="cards-grid">
+      <div class="info-card reveal">
+        <i class="fa-solid fa-compress-arrows-alt"></i>
+        <h3>Pressão</h3>
+        <p>A pressão aumenta conforme o ar é comprimido dentro do foguete, criando uma densidade de energia interna.</p>
+      </div>
+      <div class="info-card reveal">
+        <i class="fa-solid fa-battery-three-quarters"></i>
+        <h3>Energia</h3>
+        <p>O ar comprimido armazena energia potencial que será transformada em movimento cinético no disparo.</p>
+      </div>
+      <div class="info-card reveal">
+        <i class="fa-solid fa-repeat"></i>
+        <h3>Ação e Reação</h3>
+        <p>Conforme a 3ª Lei de Newton, o ar expelido para baixo gera uma força igual e oposta para cima.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tutorial" class="section glass">
+    <div class="section-title">
+      <span>Vídeo Aula</span>
+      <h2>Tutorial de Montagem</h2>
+    </div>
+    <div class="video-wrapper reveal">
+      <a href="https://youtu.be/hLs4yXlty8Q?si=UxjI0Mpbh1bPnacK">
+                <img src="https://img.youtube.com/vi/hLs4yXlty8Q/maxresdefault.jpg" />
+            </a>
+    </div>
+    <div class="wing-info reveal">
+       <img src="Asa.png" alt="Medidas da Asa" class="img-asa">
+       <p><strong>Configuração das Aletas:</strong> Altura 10cm | Base 6cm | Topo 2cm | Lado 4cm.</p>
+    </div>
+  </section>
+
+  <section id="materiais" class="section">
+    <div class="section-title">
+      <span>Componentes</span>
+      <h2>Lista de Materiais</h2>
+    </div>
+    <div class="materials-full glass reveal">
+      <div class="col">
+        <h3>Estrutura da Base</h3>
+        <ul>
+          <li>3 canos de 25cm e 2 de 12,5cm (20mm)</li>
+          <li>1 cano de 7cm (40mm)</li>
+          <li>2 joelhos, 1 T e 1 abraçadeira</li>
+          <li>4 fitas hellerman e 2 caps</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Corpo do Foguete</h3>
+        <ul>
+          <li>2 garrafas PET iguais</li>
+          <li>Pasta escolar (Asas)</li>
+          <li>Fita isolante, Arame e Balão</li>
+          <li>Bico para bomba de pressão</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="lancamento" class="section">
+    <div class="section-title">
+      <span>Decolagem</span>
+      <h2>Vídeo de Lançamento</h2>
+    </div>
+    <div class="video-wrapper reveal">
+       <a href="https://youtu.be/hLs4yXlty8Q?si=UxjI0Mpbh1bPnacK">
+                <img src="https://img.youtube.com/vi/hLs4yXlty8Q/maxresdefault.jpg" />
+            </a>
+    </div>
+  </section>
+
+  <section id="galeria" class="section">
+    <div class="section-title">
+      <span>Equipes</span>
+      <h2>Galeria das Duplas</h2>
+    </div>
+    <div class="duplas-grid">
+      <div class="dupla-card reveal"><img src="Maria E e Isabella.jpg"><p>Maria E. & Isabella</p></div>
+      <div class="dupla-card reveal"><img src="Maria V e Juliana.jpg"><p>Maria V. & Juliana</p></div>
+      <div class="dupla-card reveal"><img src="Gabriel e Davi.jpg"><p>Limas & Davi</p></div>
+      <div class="dupla-card reveal"><img src="Amana e Erick.jpg"><p>Amanda & Erick</p></div>
+      
+      <div class="dupla-card reveal"><img src="Laura e Larissa.jpg"><p>Laura & Larissa</p></div>
+      <div class="dupla-card reveal"><img src="Manuela e Kamilly.jpg"><p>Manuela & Kamilly</p></div>
+      <div class="dupla-card reveal"><img src="Isabel e Mariany.jpg"><p>Isabel & Mariany</p></div>
+      <div class="dupla-card reveal"><img src="Sandra e Camila.jpg"><p>Camila & Sandra</p></div>
+      <div class="dupla-card reveal"><img src="Ruan e Rhyan.jpg"><p>Ruan & Rhian</p></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
