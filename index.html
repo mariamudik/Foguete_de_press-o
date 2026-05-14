@@ -12,8 +12,13 @@
   <canvas id="particles"></canvas>
 
   <header class="header glass">
-    <div class="logo"> Projeto AeroSpace</div>
-    <nav>
+    <div class="menu-icon" id="menuIcon">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="logo"> AeroSpace</div>
+
+    <nav class="nav-menu" id="navMenu">
       <a href="#funciona">Funcionamento</a>
       <a href="#fisica">Física</a>
       <a href="#tutorial">Tutorial</a>
@@ -21,11 +26,13 @@
       <a href="#lancamento">Lançamento</a>
       <a href="#galeria">Equipes</a>
     </nav>
+    
+    <div class="overlay" id="overlay"></div>
   </header>
 
   <section class="hero">
     <div class="hero-content">
-      <div class="badge"> Projeto Escolar 2026</div>
+      <div class="badge">Projeto Escolar 2026</div>
       <h1>Foguete de <span>Pressão</span></h1>
       <p>Explorando a ciência aeroespacial com física e engenharia.</p>
     </div>
@@ -35,7 +42,6 @@
     </div>
   </section>
 
-  <!-- FUNCIONAMENTO -->
   <section id="funciona" class="section">
     <div class="section-title">
       <span>Operação</span>
@@ -45,7 +51,7 @@
       <div class="info-card reveal">
         <i class="fa-solid fa-wind"></i>
         <h3>Pressão do Ar</h3>
-        <p>O ar comprimido armazena energia dentro do foguete. Quanto maior a pressão, maior a força do lançamento.</p>
+        <p>O ar comprimido armazena energia dentro do foguete. Quanto maior a pressão, maior a força.</p>
       </div>
       <div class="info-card reveal">
         <i class="fa-solid fa-gauge-high"></i>
@@ -55,12 +61,7 @@
       <div class="info-card reveal">
         <i class="fa-solid fa-bolt"></i>
         <h3>Impulso</h3>
-        <p>Quando liberado, o ar comprimido sai rapidamente, empurrando o foguete para cima.</p>
-      </div>
-      <div class="info-card reveal">
-        <i class="fa-solid fa-rocket"></i>
-        <h3>Lançamento</h3>
-        <p>O foguete utiliza ação e reação para subir em alta velocidade.</p>
+        <p>Quando liberado, o ar sai rapidamente, empurrando o foguete para cima.</p>
       </div>
     </div>
   </section>
@@ -74,17 +75,17 @@
       <div class="info-card reveal">
         <i class="fa-solid fa-compress-arrows-alt"></i>
         <h3>Pressão</h3>
-        <p>A pressão aumenta conforme o ar é comprimido dentro do foguete, criando uma densidade de energia interna.</p>
+        <p>A pressão aumenta conforme o ar é comprimido, criando uma densidade de energia interna.</p>
       </div>
       <div class="info-card reveal">
         <i class="fa-solid fa-battery-three-quarters"></i>
         <h3>Energia</h3>
-        <p>O ar comprimido armazena energia potencial que será transformada em movimento cinético no disparo.</p>
+        <p>O ar armazena energia potencial que será transformada em movimento cinético.</p>
       </div>
       <div class="info-card reveal">
         <i class="fa-solid fa-repeat"></i>
         <h3>Ação e Reação</h3>
-        <p>Conforme a 3ª Lei de Newton, o ar expelido para baixo gera uma força igual e oposta para cima.</p>
+        <p>3ª Lei de Newton: o ar expelido para baixo gera uma força igual e oposta para cima.</p>
       </div>
     </div>
   </section>
@@ -94,11 +95,21 @@
       <span>Vídeo Aula</span>
       <h2>Tutorial de Montagem</h2>
     </div>
+    
     <div class="video-wrapper reveal">
-      <a href="https://youtu.be/hLs4yXlty8Q?si=UxjI0Mpbh1bPnacK">
-                <img src="https://img.youtube.com/vi/hLs4yXlty8Q/maxresdefault.jpg" />
-            </a>
+      <p style="text-align: center; margin-bottom: 10px; color: #3b82f6;">Parte 1: Base</p>
+      <a href="https://youtu.be/WPBO14yXno4" target="_blank">
+          <img src="https://img.youtube.com/vi/WPBO14yXno4/maxresdefault.jpg" alt="Video Tutorial 1">
+      </a>
     </div>
+
+    <div class="video-wrapper reveal" style="margin-top: 40px;">
+      <p style="text-align: center; margin-bottom: 10px; color: #3b82f6;">Parte 2: Foguete</p>
+      <a href="https://youtu.be/5AQl14Kxvn8" target="_blank">
+          <img src="https://img.youtube.com/vi/5AQl14Kxvn8/maxresdefault.jpg" alt="Video Tutorial 2">
+      </a>
+    </div>
+
     <div class="wing-info reveal">
        <img src="Asa.png" alt="Medidas da Asa" class="img-asa">
        <p><strong>Configuração das Aletas:</strong> Altura 10cm | Base 6cm | Topo 2cm | Lado 4cm.</p>
@@ -116,8 +127,8 @@
         <ul>
           <li>3 canos de 25cm e 2 de 12,5cm (20mm)</li>
           <li>1 cano de 7cm (40mm)</li>
-          <li>2 joelhos, 1 T e 1 abraçadeira</li>
-          <li>4 fitas hellerman e 2 caps</li>
+          <li>2 joelhos, 1 T, 2 caps e 1 abraçadeira</li>
+          <li>1 bico de câmara de pneu de bicicleta</li>
         </ul>
       </div>
       <div class="col">
@@ -125,8 +136,7 @@
         <ul>
           <li>2 garrafas PET iguais</li>
           <li>Pasta escolar (Asas)</li>
-          <li>Fita isolante, Arame e Balão</li>
-          <li>Bico para bomba de pressão</li>
+          <li>Fita isolante</li>
         </ul>
       </div>
     </div>
@@ -138,9 +148,9 @@
       <h2>Vídeo de Lançamento</h2>
     </div>
     <div class="video-wrapper reveal">
-       <a href="https://youtu.be/hLs4yXlty8Q?si=UxjI0Mpbh1bPnacK">
-                <img src="https://img.youtube.com/vi/hLs4yXlty8Q/maxresdefault.jpg" />
-            </a>
+       <a href="https://youtu.be/hLs4yXlty8Q" target="_blank">
+          <img src="https://img.youtube.com/vi/hLs4yXlty8Q/maxresdefault.jpg" alt="Video Lancamento">
+      </a>
     </div>
   </section>
 
@@ -150,16 +160,15 @@
       <h2>Galeria das Duplas</h2>
     </div>
     <div class="duplas-grid">
-      <div class="dupla-card reveal"><img src="Maria E e Isabella.jpg"><p>Maria E. & Isabella</p></div>
-      <div class="dupla-card reveal"><img src="Maria V e Juliana.jpg"><p>Maria V. & Juliana</p></div>
-      <div class="dupla-card reveal"><img src="Gabriel e Davi.jpg"><p>Limas & Davi</p></div>
-      <div class="dupla-card reveal"><img src="Amana e Erick.jpg"><p>Amanda & Erick</p></div>
-      
+      <div class="dupla-card reveal"><img src="Maria E e Isabella.jpg"><p>Maria Eduarda & Isabella</p></div>
+      <div class="dupla-card reveal"><img src="Maria V e Juliana.jpg"><p>Maria Vitória & Juliana</p></div>
+      <div class="dupla-card reveal"><img src="Gabriel e Davi.jpg"><p>Gabriel & Davi</p></div>
+      <div class="dupla-card reveal"><img src="Amana e Erick.jpg"><p>Amanda & Erike</p></div>
       <div class="dupla-card reveal"><img src="Laura e Larissa.jpg"><p>Laura & Larissa</p></div>
       <div class="dupla-card reveal"><img src="Manuela e Kamilly.jpg"><p>Manuela & Kamilly</p></div>
-      <div class="dupla-card reveal"><img src="Isabel e Mariany.jpg"><p>Isabel & Mariany</p></div>
+      <div class="dupla-card reveal"><img src="Isabel e Mariany.jpg"><p>Izabel & Mariany</p></div>
       <div class="dupla-card reveal"><img src="Sandra e Camila.jpg"><p>Camila & Sandra</p></div>
-      <div class="dupla-card reveal"><img src="Ruan e Rhyan.jpg"><p>Ruan & Rhian</p></div>
+      <div class="dupla-card reveal"><img src="Ruan e Rhyan.jpg"><p>Ruan & Rhyan</p></div>
     </div>
   </section>
 

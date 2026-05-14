@@ -1,29 +1,22 @@
-/* =========================
-SCROLL REVEAL (Efeito de Surgir)
-========================= */
+/* REVEAL ON SCROLL */
 const reveals = document.querySelectorAll(".reveal");
 
 function reveal() {
   reveals.forEach(el => {
     const windowHeight = window.innerHeight;
     const elementTop = el.getBoundingClientRect().top;
-    const revealPoint = 100;
-
-    if (elementTop < windowHeight - revealPoint) {
+    if (elementTop < windowHeight - 100) {
       el.classList.add("active");
     }
   });
 }
 
 window.addEventListener("scroll", reveal);
-reveal(); // Dispara ao carregar a página
+window.addEventListener("load", reveal);
 
-/* =========================
-PARTÍCULAS DE FUNDO
-========================= */
+/* PARTÍCULAS */
 const canvas = document.getElementById("particles");
 const ctx = canvas.getContext("2d");
-
 canvas.width = window.innerWidth;
 canvas.height = window.innerHeight;
 
@@ -46,7 +39,7 @@ class Particle {
     if (this.y < 0) this.y = canvas.height;
   }
   draw() {
-    ctx.fillStyle = "rgba(59, 130, 246, 0.4)"; // Azul Aerospace
+    ctx.fillStyle = "rgba(59, 130, 246, 0.4)";
     ctx.beginPath();
     ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
     ctx.fill();
@@ -55,17 +48,12 @@ class Particle {
 
 function init() {
   particles = [];
-  for (let i = 0; i < 80; i++) {
-    particles.push(new Particle());
-  }
+  for (let i = 0; i < 80; i++) particles.push(new Particle());
 }
 
 function animate() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-  particles.forEach(p => {
-    p.update();
-    p.draw();
-  });
+  particles.forEach(p => { p.update(); p.draw(); });
   requestAnimationFrame(animate);
 }
 
@@ -76,4 +64,25 @@ window.addEventListener("resize", () => {
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
   init();
+});
+
+/* MENU */
+const menuIcon = document.getElementById('menuIcon');
+const navMenu = document.getElementById('navMenu');
+const overlay = document.getElementById('overlay');
+const navLinks = document.querySelectorAll('.nav-menu a');
+
+function toggleMenu() {
+  navMenu.classList.toggle('active');
+  overlay.classList.toggle('active');
+  const icon = menuIcon.querySelector('i');
+  icon.classList.toggle('fa-bars');
+  icon.classList.toggle('fa-xmark');
+}
+
+menuIcon.addEventListener('click', toggleMenu);
+overlay.addEventListener('click', toggleMenu);
+
+navLinks.forEach(link => {
+  link.addEventListener('click', toggleMenu);
 });
